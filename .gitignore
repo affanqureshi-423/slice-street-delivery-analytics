@@ -1,0 +1,8 @@
+# NEVER commit secrets, passwords, keys or connection strings
+*.env
+.env
+secrets*
+*.pbix.bak
+__pycache__/
+.pytest_cache/
+.DS_Store

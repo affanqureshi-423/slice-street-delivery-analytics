@@ -1,0 +1,2653 @@
+[
+ {
+  "complaint_id": "CMP-00001",
+  "order_id": "SS-20260901-ST001-0074",
+  "created_at": "2026-09-02 00:10:32",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00002",
+  "order_id": "SS-20260902-ST001-0063",
+  "created_at": "2026-09-02 21:39:40",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00003",
+  "order_id": "SS-20260902-ST002-0008",
+  "created_at": "2026-09-03 01:07:43",
+  "category": "Missing item",
+  "status": "Open",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00004",
+  "order_id": "SS-20260903-ST003-0020",
+  "created_at": "2026-09-03 19:31:55",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00005",
+  "order_id": "SS-20260904-ST001-0034",
+  "created_at": "2026-09-04 15:12:14",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00006",
+  "order_id": "SS-20260904-ST001-0066",
+  "created_at": "2026-09-04 17:44:53",
+  "category": "Late delivery",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00007",
+  "order_id": "SS-20260904-ST002-0062",
+  "created_at": "2026-09-04 21:17:31",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00008",
+  "order_id": "SS-20260904-ST002-0095",
+  "created_at": "2026-09-04 21:56:07",
+  "category": "Wrong item",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00009",
+  "order_id": "SS-20260904-ST002-0009",
+  "created_at": "2026-09-04 22:17:39",
+  "category": "Missing item",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00010",
+  "order_id": "SS-20260905-ST001-0038",
+  "created_at": "2026-09-05 13:43:26",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00011",
+  "order_id": "SS-20260905-ST001-0033",
+  "created_at": "2026-09-05 14:27:35",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00012",
+  "order_id": "SS-20260905-ST003-0022",
+  "created_at": "2026-09-05 15:37:06",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00013",
+  "order_id": "SS-20260905-ST003-0029",
+  "created_at": "2026-09-05 17:11:13",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00014",
+  "order_id": "SS-20260905-ST001-0040",
+  "created_at": "2026-09-05 19:12:55",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 10.49
+  }
+ },
+ {
+  "complaint_id": "CMP-00015",
+  "order_id": "SS-20260905-ST001-0029",
+  "created_at": "2026-09-05 20:50:51",
+  "category": "Late delivery",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00016",
+  "order_id": "SS-20260905-ST002-0012",
+  "created_at": "2026-09-05 21:57:27",
+  "category": "Late delivery",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 24.98
+  }
+ },
+ {
+  "complaint_id": "CMP-00017",
+  "order_id": "SS-20260906-ST001-0011",
+  "created_at": "2026-09-06 15:38:15",
+  "category": "Wrong item",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 11.99
+  }
+ },
+ {
+  "complaint_id": "CMP-00018",
+  "order_id": "SS-20260906-ST003-0064",
+  "created_at": "2026-09-06 19:24:00",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00019",
+  "order_id": "SS-20260906-ST001-0040",
+  "created_at": "2026-09-06 19:58:53",
+  "category": "Late delivery",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00020",
+  "order_id": "SS-20260907-ST001-0003",
+  "created_at": "2026-09-07 18:46:05",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00021",
+  "order_id": "SS-20260907-ST003-0005",
+  "created_at": "2026-09-07 20:08:40",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00022",
+  "order_id": "SS-20260907-ST002-0031",
+  "created_at": "2026-09-07 23:18:41",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00023",
+  "order_id": "SS-20260908-ST001-0017",
+  "created_at": "2026-09-08 19:26:29",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00024",
+  "order_id": "SS-20260908-ST001-0077",
+  "created_at": "2026-09-08 19:46:37",
+  "category": "Wrong item",
+  "status": "Open",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00025",
+  "order_id": "SS-20260908-ST002-0015",
+  "created_at": "2026-09-08 21:41:38",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00026",
+  "order_id": "SS-20260908-ST001-0031",
+  "created_at": "2026-09-08 21:50:05",
+  "category": "Cold food",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 22.98
+  }
+ },
+ {
+  "complaint_id": "CMP-00027",
+  "order_id": "SS-20260908-ST001-0088",
+  "created_at": "2026-09-08 22:18:53",
+  "category": "Wrong item",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00028",
+  "order_id": "SS-20260908-ST003-0008",
+  "created_at": "2026-09-09 00:33:04",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 13.99
+  }
+ },
+ {
+  "complaint_id": "CMP-00029",
+  "order_id": "SS-20260909-ST001-0059",
+  "created_at": "2026-09-09 17:41:23",
+  "category": "Missing item",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00030",
+  "order_id": "SS-20260909-ST001-0050",
+  "created_at": "2026-09-09 18:51:56",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00031",
+  "order_id": "SS-20260910-ST003-0002",
+  "created_at": "2026-09-10 16:04:29",
+  "category": "Missing item",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00032",
+  "order_id": "SS-20260910-ST002-0010",
+  "created_at": "2026-09-10 22:49:26",
+  "category": "Late delivery",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00033",
+  "order_id": "SS-20260910-ST002-0034",
+  "created_at": "2026-09-10 23:27:45",
+  "category": "Wrong item",
+  "status": "Open",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00034",
+  "order_id": "SS-20260910-ST001-0036",
+  "created_at": "2026-09-11 00:50:47",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00035",
+  "order_id": "SS-20260911-ST003-0028",
+  "created_at": "2026-09-11 15:39:56",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00036",
+  "order_id": "SS-20260911-ST001-0062",
+  "created_at": "2026-09-11 18:55:04",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00037",
+  "order_id": "SS-20260911-ST003-0033",
+  "created_at": "2026-09-11 20:06:43",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00038",
+  "order_id": "SS-20260911-ST001-0146",
+  "created_at": "2026-09-11 20:23:48",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00039",
+  "order_id": "SS-20260911-ST001-0129",
+  "created_at": "2026-09-11 20:27:43",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00040",
+  "order_id": "SS-20260911-ST003-0057",
+  "created_at": "2026-09-11 20:46:11",
+  "category": "Late delivery",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00041",
+  "order_id": "SS-20260911-ST003-0074",
+  "created_at": "2026-09-11 21:23:04",
+  "category": "Late delivery",
+  "status": "Closed",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00042",
+  "order_id": "SS-20260912-ST001-0105",
+  "created_at": "2026-09-12 20:13:46",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00043",
+  "order_id": "SS-20260912-ST002-0026",
+  "created_at": "2026-09-12 22:27:19",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00044",
+  "order_id": "SS-20260912-ST002-0075",
+  "created_at": "2026-09-12 23:10:24",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00045",
+  "order_id": "SS-20260914-ST001-0071",
+  "created_at": "2026-09-14 19:50:59",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00046",
+  "order_id": "SS-20260915-ST001-0042",
+  "created_at": "2026-09-15 14:30:59",
+  "category": "Wrong item",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00047",
+  "order_id": "SS-20260917-ST003-0030",
+  "created_at": "2026-09-17 17:23:45",
+  "category": "Missing item",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00048",
+  "order_id": "SS-20260917-ST001-0103",
+  "created_at": "2026-09-17 18:40:43",
+  "category": "Missing item",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00049",
+  "order_id": "SS-20260917-ST002-0024",
+  "created_at": "2026-09-17 22:17:11",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 18.48
+  }
+ },
+ {
+  "complaint_id": "CMP-00050",
+  "order_id": "SS-20260918-ST003-0066",
+  "created_at": "2026-09-18 17:42:02",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00051",
+  "order_id": "SS-20260918-ST002-0064",
+  "created_at": "2026-09-18 19:13:07",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00052",
+  "order_id": "SS-20260918-ST003-0005",
+  "created_at": "2026-09-18 21:19:30",
+  "category": "Wrong item",
+  "status": "Open",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00053",
+  "order_id": "SS-20260918-ST001-0012",
+  "created_at": "2026-09-18 21:19:57",
+  "category": "Cold food",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00054",
+  "order_id": "SS-20260918-ST001-0029",
+  "created_at": "2026-09-18 21:44:09",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00055",
+  "order_id": "SS-20260918-ST002-0080",
+  "created_at": "2026-09-18 22:45:51",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00056",
+  "order_id": "SS-20260918-ST001-0067",
+  "created_at": "2026-09-18 23:56:05",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00057",
+  "order_id": "SS-20260919-ST002-0088",
+  "created_at": "2026-09-19 16:31:55",
+  "category": "Wrong item",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00058",
+  "order_id": "SS-20260919-ST003-0074",
+  "created_at": "2026-09-19 17:30:34",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00059",
+  "order_id": "SS-20260919-ST001-0017",
+  "created_at": "2026-09-19 22:19:09",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00060",
+  "order_id": "SS-20260919-ST003-0019",
+  "created_at": "2026-09-19 22:46:46",
+  "category": "Late delivery",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00061",
+  "order_id": "SS-20260920-ST001-0012",
+  "created_at": "2026-09-20 21:12:03",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 24.98
+  }
+ },
+ {
+  "complaint_id": "CMP-00062",
+  "order_id": "SS-20260920-ST001-0054",
+  "created_at": "2026-09-20 21:26:52",
+  "category": "Cold food",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00063",
+  "order_id": "SS-20260922-ST003-0012",
+  "created_at": "2026-09-22 14:37:42",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00064",
+  "order_id": "SS-20260922-ST003-0011",
+  "created_at": "2026-09-22 18:34:38",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 11.99
+  }
+ },
+ {
+  "complaint_id": "CMP-00065",
+  "order_id": "SS-20260923-ST002-0039",
+  "created_at": "2026-09-23 22:33:14",
+  "category": "Cold food",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 32.98
+  }
+ },
+ {
+  "complaint_id": "CMP-00066",
+  "order_id": "SS-20260923-ST001-0050",
+  "created_at": "2026-09-23 22:58:46",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00067",
+  "order_id": "SS-20260924-ST001-0008",
+  "created_at": "2026-09-24 15:20:53",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 16.48
+  }
+ },
+ {
+  "complaint_id": "CMP-00068",
+  "order_id": "SS-20260924-ST003-0052",
+  "created_at": "2026-09-24 19:19:00",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00069",
+  "order_id": "SS-20260925-ST002-0072",
+  "created_at": "2026-09-25 15:44:11",
+  "category": "Cold food",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00070",
+  "order_id": "SS-20260925-ST001-0123",
+  "created_at": "2026-09-25 17:18:36",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00071",
+  "order_id": "SS-20260925-ST003-0055",
+  "created_at": "2026-09-25 21:36:35",
+  "category": "Cold food",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00072",
+  "order_id": "SS-20260925-ST002-0008",
+  "created_at": "2026-09-25 21:44:20",
+  "category": "Late delivery",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00073",
+  "order_id": "SS-20260925-ST001-0017",
+  "created_at": "2026-09-25 22:58:39",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00074",
+  "order_id": "SS-20260925-ST002-0064",
+  "created_at": "2026-09-26 01:09:40",
+  "category": "Late delivery",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00075",
+  "order_id": "SS-20260926-ST001-0027",
+  "created_at": "2026-09-26 17:28:11",
+  "category": "Wrong item",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00076",
+  "order_id": "SS-20260926-ST003-0001",
+  "created_at": "2026-09-26 20:20:08",
+  "category": "Late delivery",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00077",
+  "order_id": "SS-20260926-ST003-0062",
+  "created_at": "2026-09-26 22:01:55",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00078",
+  "order_id": "SS-20260926-ST001-0147",
+  "created_at": "2026-09-26 22:49:04",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 18.98
+  }
+ },
+ {
+  "complaint_id": "CMP-00079",
+  "order_id": "SS-20260927-ST001-0086",
+  "created_at": "2026-09-28 02:20:29",
+  "category": "Missing item",
+  "status": "Open",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00080",
+  "order_id": "SS-20260928-ST001-0080",
+  "created_at": "2026-09-28 14:58:05",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00081",
+  "order_id": "SS-20260928-ST002-0022",
+  "created_at": "2026-09-28 20:25:16",
+  "category": "Missing item",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00082",
+  "order_id": "SS-20260928-ST001-0003",
+  "created_at": "2026-09-28 21:21:07",
+  "category": "Cold food",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00083",
+  "order_id": "SS-20260929-ST001-0008",
+  "created_at": "2026-09-29 14:43:43",
+  "category": "Cold food",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00084",
+  "order_id": "SS-20260929-ST001-0016",
+  "created_at": "2026-09-29 17:18:16",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00085",
+  "order_id": "SS-20260930-ST003-0007",
+  "created_at": "2026-09-30 21:14:29",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00086",
+  "order_id": "SS-20260930-ST002-0052",
+  "created_at": "2026-09-30 21:38:34",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 36.48
+  }
+ },
+ {
+  "complaint_id": "CMP-00087",
+  "order_id": "SS-20261002-ST003-0040",
+  "created_at": "2026-10-02 18:30:19",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00088",
+  "order_id": "SS-20261002-ST003-0067",
+  "created_at": "2026-10-02 23:28:13",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00089",
+  "order_id": "SS-20261002-ST002-0052",
+  "created_at": "2026-10-02 23:57:55",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00090",
+  "order_id": "SS-20261003-ST003-0031",
+  "created_at": "2026-10-03 15:35:35",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 28.48
+  }
+ },
+ {
+  "complaint_id": "CMP-00091",
+  "order_id": "SS-20261003-ST002-0013",
+  "created_at": "2026-10-03 17:34:01",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00092",
+  "order_id": "SS-20261003-ST001-0009",
+  "created_at": "2026-10-03 17:53:33",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00093",
+  "order_id": "SS-20261003-ST001-0006",
+  "created_at": "2026-10-03 19:44:11",
+  "category": "Late delivery",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00094",
+  "order_id": "SS-20261003-ST002-0050",
+  "created_at": "2026-10-04 00:03:04",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00095",
+  "order_id": "SS-20261004-ST001-0054",
+  "created_at": "2026-10-04 18:32:28",
+  "category": "Cold food",
+  "status": "Open",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00096",
+  "order_id": "SS-20261006-ST001-0042",
+  "created_at": "2026-10-07 00:27:37",
+  "category": "Cold food",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00097",
+  "order_id": "SS-20261007-ST002-0051",
+  "created_at": "2026-10-07 14:48:20",
+  "category": "Cold food",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00098",
+  "order_id": "SS-20261007-ST002-0028",
+  "created_at": "2026-10-07 15:19:12",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00099",
+  "order_id": "SS-20261007-ST001-0033",
+  "created_at": "2026-10-07 19:52:56",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00100",
+  "order_id": "SS-20261008-ST001-0028",
+  "created_at": "2026-10-08 19:46:35",
+  "category": "Late delivery",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 22.48
+  }
+ },
+ {
+  "complaint_id": "CMP-00101",
+  "order_id": "SS-20261008-ST001-0075",
+  "created_at": "2026-10-08 22:38:07",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00102",
+  "order_id": "SS-20261008-ST001-0082",
+  "created_at": "2026-10-08 23:38:51",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 25.48
+  }
+ },
+ {
+  "complaint_id": "CMP-00103",
+  "order_id": "SS-20261009-ST003-0062",
+  "created_at": "2026-10-09 16:45:57",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00104",
+  "order_id": "SS-20261009-ST001-0044",
+  "created_at": "2026-10-09 19:43:47",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00105",
+  "order_id": "SS-20261009-ST003-0002",
+  "created_at": "2026-10-09 20:10:07",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 6.39
+  }
+ },
+ {
+  "complaint_id": "CMP-00106",
+  "order_id": "SS-20261009-ST003-0070",
+  "created_at": "2026-10-09 21:08:38",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00107",
+  "order_id": "SS-20261009-ST002-0013",
+  "created_at": "2026-10-09 23:50:21",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 15.49
+  }
+ },
+ {
+  "complaint_id": "CMP-00108",
+  "order_id": "SS-20261010-ST002-0011",
+  "created_at": "2026-10-10 17:48:14",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00109",
+  "order_id": "SS-20261010-ST001-0055",
+  "created_at": "2026-10-10 22:02:30",
+  "category": "Wrong item",
+  "status": "Open",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00110",
+  "order_id": "SS-20261011-ST003-0030",
+  "created_at": "2026-10-11 15:49:14",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00111",
+  "order_id": "SS-20261011-ST002-0024",
+  "created_at": "2026-10-11 22:40:07",
+  "category": "Wrong item",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00112",
+  "order_id": "SS-20261012-ST001-0028",
+  "created_at": "2026-10-12 14:42:26",
+  "category": "Cold food",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 27.48
+  }
+ },
+ {
+  "complaint_id": "CMP-00113",
+  "order_id": "SS-20261012-ST001-0037",
+  "created_at": "2026-10-12 21:46:43",
+  "category": "Missing item",
+  "status": "Open",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00114",
+  "order_id": "SS-20261012-ST001-0067",
+  "created_at": "2026-10-12 22:52:18",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00115",
+  "order_id": "SS-20261012-ST003-0037",
+  "created_at": "2026-10-12 22:54:59",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00116",
+  "order_id": "SS-20261013-ST002-0024",
+  "created_at": "2026-10-13 19:21:55",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00117",
+  "order_id": "SS-20261013-ST002-0035",
+  "created_at": "2026-10-13 19:32:30",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00118",
+  "order_id": "SS-20261013-ST001-0089",
+  "created_at": "2026-10-13 19:48:31",
+  "category": "Late delivery",
+  "status": "Closed",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00119",
+  "order_id": "SS-20261013-ST003-0005",
+  "created_at": "2026-10-13 21:52:38",
+  "category": "Missing item",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00120",
+  "order_id": "SS-20261014-ST001-0032",
+  "created_at": "2026-10-14 16:05:05",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00121",
+  "order_id": "SS-20261014-ST001-0078",
+  "created_at": "2026-10-14 20:26:10",
+  "category": "Wrong item",
+  "status": "Open",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00122",
+  "order_id": "SS-20261014-ST003-0017",
+  "created_at": "2026-10-14 20:47:38",
+  "category": "Wrong item",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00123",
+  "order_id": "SS-20261014-ST002-0021",
+  "created_at": "2026-10-14 22:50:52",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00124",
+  "order_id": "SS-20261015-ST002-0041",
+  "created_at": "2026-10-15 19:16:25",
+  "category": "Cold food",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00125",
+  "order_id": "SS-20261015-ST001-0028",
+  "created_at": "2026-10-15 21:56:06",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 9.74
+  }
+ },
+ {
+  "complaint_id": "CMP-00126",
+  "order_id": "SS-20261016-ST002-0015",
+  "created_at": "2026-10-16 14:49:57",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00127",
+  "order_id": "SS-20261016-ST001-0082",
+  "created_at": "2026-10-16 21:55:10",
+  "category": "Late delivery",
+  "status": "Closed",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00128",
+  "order_id": "SS-20261016-ST001-0138",
+  "created_at": "2026-10-16 23:36:01",
+  "category": "Cold food",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00129",
+  "order_id": "SS-20261017-ST001-0050",
+  "created_at": "2026-10-17 18:07:11",
+  "category": "Cold food",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00130",
+  "order_id": "SS-20261017-ST002-0023",
+  "created_at": "2026-10-17 21:59:36",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00131",
+  "order_id": "SS-20261017-ST003-0001",
+  "created_at": "2026-10-17 22:31:02",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00132",
+  "order_id": "SS-20261018-ST001-0076",
+  "created_at": "2026-10-18 16:53:28",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00133",
+  "order_id": "SS-20261018-ST003-0049",
+  "created_at": "2026-10-18 21:06:16",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00134",
+  "order_id": "SS-20261019-ST002-0012",
+  "created_at": "2026-10-19 18:55:46",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00135",
+  "order_id": "SS-20261019-ST002-0007",
+  "created_at": "2026-10-19 20:54:34",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00136",
+  "order_id": "SS-20261019-ST001-0054",
+  "created_at": "2026-10-19 21:02:00",
+  "category": "Cold food",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00137",
+  "order_id": "SS-20261019-ST001-0081",
+  "created_at": "2026-10-19 21:14:04",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00138",
+  "order_id": "SS-20261019-ST003-0039",
+  "created_at": "2026-10-19 22:04:53",
+  "category": "Late delivery",
+  "status": "Open",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00139",
+  "order_id": "SS-20261020-ST001-0055",
+  "created_at": "2026-10-20 16:01:48",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00140",
+  "order_id": "SS-20261021-ST003-0011",
+  "created_at": "2026-10-21 19:12:18",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 17.48
+  }
+ },
+ {
+  "complaint_id": "CMP-00141",
+  "order_id": "SS-20261022-ST002-0010",
+  "created_at": "2026-10-22 21:34:31",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 14.99
+  }
+ },
+ {
+  "complaint_id": "CMP-00142",
+  "order_id": "SS-20261022-ST001-0094",
+  "created_at": "2026-10-23 00:19:13",
+  "category": "Cold food",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00143",
+  "order_id": "SS-20261022-ST001-0061",
+  "created_at": "2026-10-23 01:09:42",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00144",
+  "order_id": "SS-20261023-ST003-0058",
+  "created_at": "2026-10-23 16:34:50",
+  "category": "Late delivery",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00145",
+  "order_id": "SS-20261023-ST003-0082",
+  "created_at": "2026-10-23 20:39:49",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 28.48
+  }
+ },
+ {
+  "complaint_id": "CMP-00146",
+  "order_id": "SS-20261023-ST002-0091",
+  "created_at": "2026-10-23 21:36:49",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00147",
+  "order_id": "SS-20261023-ST002-0085",
+  "created_at": "2026-10-23 22:11:34",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00148",
+  "order_id": "SS-20261023-ST002-0083",
+  "created_at": "2026-10-23 22:38:38",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00149",
+  "order_id": "SS-20261023-ST003-0074",
+  "created_at": "2026-10-23 22:44:26",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00150",
+  "order_id": "SS-20261025-ST001-0107",
+  "created_at": "2026-10-25 15:37:53",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00151",
+  "order_id": "SS-20261025-ST003-0009",
+  "created_at": "2026-10-25 18:45:14",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 11.49
+  }
+ },
+ {
+  "complaint_id": "CMP-00152",
+  "order_id": "SS-20261025-ST001-0069",
+  "created_at": "2026-10-25 19:52:02",
+  "category": "Missing item",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00153",
+  "order_id": "SS-20261025-ST001-0125",
+  "created_at": "2026-10-25 22:01:55",
+  "category": "Missing item",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00154",
+  "order_id": "SS-20261025-ST001-0066",
+  "created_at": "2026-10-25 22:24:55",
+  "category": "Missing item",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 14.28
+  }
+ },
+ {
+  "complaint_id": "CMP-00155",
+  "order_id": "SS-20261026-ST003-0013",
+  "created_at": "2026-10-26 18:22:56",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00156",
+  "order_id": "SS-20261026-ST001-0043",
+  "created_at": "2026-10-26 19:57:49",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00157",
+  "order_id": "SS-20261027-ST002-0042",
+  "created_at": "2026-10-27 21:40:25",
+  "category": "Cold food",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00158",
+  "order_id": "SS-20261028-ST001-0038",
+  "created_at": "2026-10-28 22:20:54",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00159",
+  "order_id": "SS-20261028-ST002-0055",
+  "created_at": "2026-10-28 23:24:15",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00160",
+  "order_id": "SS-20261029-ST001-0032",
+  "created_at": "2026-10-29 12:51:30",
+  "category": "Cold food",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00161",
+  "order_id": "SS-20261029-ST002-0063",
+  "created_at": "2026-10-29 14:14:44",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00162",
+  "order_id": "SS-20261029-ST003-0006",
+  "created_at": "2026-10-29 14:16:50",
+  "category": "Missing item",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00163",
+  "order_id": "SS-20261029-ST003-0034",
+  "created_at": "2026-10-29 18:41:52",
+  "category": "Wrong item",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00164",
+  "order_id": "SS-20261029-ST001-0020",
+  "created_at": "2026-10-29 23:30:03",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00165",
+  "order_id": "SS-20261030-ST001-0054",
+  "created_at": "2026-10-30 18:19:31",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00166",
+  "order_id": "SS-20261030-ST002-0089",
+  "created_at": "2026-10-30 18:34:14",
+  "category": "Wrong item",
+  "status": "Open",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00167",
+  "order_id": "SS-20261030-ST003-0007",
+  "created_at": "2026-10-30 18:53:03",
+  "category": "Missing item",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 6.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00168",
+  "order_id": "SS-20261030-ST001-0056",
+  "created_at": "2026-10-30 19:50:50",
+  "category": "Late delivery",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00169",
+  "order_id": "SS-20261030-ST003-0045",
+  "created_at": "2026-10-30 19:58:47",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00170",
+  "order_id": "SS-20261030-ST003-0062",
+  "created_at": "2026-10-30 20:26:01",
+  "category": "Missing item",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00171",
+  "order_id": "SS-20261030-ST002-0088",
+  "created_at": "2026-10-30 20:37:46",
+  "category": "Late delivery",
+  "status": "Closed",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00172",
+  "order_id": "SS-20261030-ST003-0040",
+  "created_at": "2026-10-30 21:23:34",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00173",
+  "order_id": "SS-20261030-ST001-0033",
+  "created_at": "2026-10-30 21:43:21",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00174",
+  "order_id": "SS-20261030-ST003-0027",
+  "created_at": "2026-10-30 22:10:11",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00175",
+  "order_id": "SS-20261030-ST001-0137",
+  "created_at": "2026-10-31 00:10:03",
+  "category": "Late delivery",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00176",
+  "order_id": "SS-20261031-ST003-0070",
+  "created_at": "2026-10-31 21:21:29",
+  "category": "Cold food",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00177",
+  "order_id": "SS-20261031-ST003-0130",
+  "created_at": "2026-10-31 23:14:51",
+  "category": "Cold food",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 5.99
+  }
+ },
+ {
+  "complaint_id": "CMP-00178",
+  "order_id": "SS-20261031-ST001-0176",
+  "created_at": "2026-11-01 01:52:31",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00179",
+  "order_id": "SS-20261031-ST001-0144",
+  "created_at": "2026-11-01 02:11:55",
+  "category": "Late delivery",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00180",
+  "order_id": "SS-20261101-ST001-0008",
+  "created_at": "2026-11-01 13:39:48",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 7.99
+  }
+ },
+ {
+  "complaint_id": "CMP-00181",
+  "order_id": "SS-20261101-ST001-0057",
+  "created_at": "2026-11-01 19:28:55",
+  "category": "Missing item",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00182",
+  "order_id": "SS-20261101-ST001-0020",
+  "created_at": "2026-11-01 19:38:02",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00183",
+  "order_id": "SS-20261101-ST001-0106",
+  "created_at": "2026-11-01 23:16:08",
+  "category": "Late delivery",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 7.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00184",
+  "order_id": "SS-20261102-ST001-0026",
+  "created_at": "2026-11-02 16:52:09",
+  "category": "Wrong item",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 8.99
+  }
+ },
+ {
+  "complaint_id": "CMP-00185",
+  "order_id": "SS-20261102-ST001-0050",
+  "created_at": "2026-11-02 18:11:05",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 13.12
+  }
+ },
+ {
+  "complaint_id": "CMP-00186",
+  "order_id": "SS-20261102-ST001-0067",
+  "created_at": "2026-11-02 18:16:24",
+  "category": "Cold food",
+  "status": "Open",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00187",
+  "order_id": "SS-20261102-ST001-0020",
+  "created_at": "2026-11-02 20:34:39",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00188",
+  "order_id": "SS-20261102-ST002-0051",
+  "created_at": "2026-11-02 20:41:43",
+  "category": "Cold food",
+  "status": "Open",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00189",
+  "order_id": "SS-20261102-ST003-0012",
+  "created_at": "2026-11-02 20:57:51",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00190",
+  "order_id": "SS-20261103-ST002-0012",
+  "created_at": "2026-11-03 14:46:00",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00191",
+  "order_id": "SS-20261103-ST002-0053",
+  "created_at": "2026-11-03 18:39:53",
+  "category": "Missing item",
+  "status": "Open",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00192",
+  "order_id": "SS-20261103-ST001-0060",
+  "created_at": "2026-11-03 23:22:40",
+  "category": "Missing item",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00193",
+  "order_id": "SS-20261104-ST003-0043",
+  "created_at": "2026-11-04 22:59:39",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00194",
+  "order_id": "SS-20261104-ST001-0056",
+  "created_at": "2026-11-04 23:45:56",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00195",
+  "order_id": "SS-20261105-ST001-0128",
+  "created_at": "2026-11-05 22:21:55",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 8.49
+  }
+ },
+ {
+  "complaint_id": "CMP-00196",
+  "order_id": "SS-20261105-ST003-0072",
+  "created_at": "2026-11-05 22:36:07",
+  "category": "Wrong item",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00197",
+  "order_id": "SS-20261106-ST002-0030",
+  "created_at": "2026-11-06 19:08:40",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00198",
+  "order_id": "SS-20261106-ST002-0020",
+  "created_at": "2026-11-06 22:08:09",
+  "category": "Wrong item",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00199",
+  "order_id": "SS-20261106-ST002-0036",
+  "created_at": "2026-11-06 22:30:39",
+  "category": "Late delivery",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 29.48
+  }
+ },
+ {
+  "complaint_id": "CMP-00200",
+  "order_id": "SS-20261106-ST003-0058",
+  "created_at": "2026-11-06 23:23:52",
+  "category": "Missing item",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00201",
+  "order_id": "SS-20261106-ST001-0131",
+  "created_at": "2026-11-07 01:58:34",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00202",
+  "order_id": "SS-20261107-ST001-0072",
+  "created_at": "2026-11-07 19:59:18",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00203",
+  "order_id": "SS-20261107-ST001-0011",
+  "created_at": "2026-11-07 21:09:21",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00204",
+  "order_id": "SS-20261107-ST001-0148",
+  "created_at": "2026-11-07 23:39:20",
+  "category": "Late delivery",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00205",
+  "order_id": "SS-20261108-ST001-0033",
+  "created_at": "2026-11-08 20:52:37",
+  "category": "Cold food",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00206",
+  "order_id": "SS-20261108-ST003-0047",
+  "created_at": "2026-11-08 21:41:47",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00207",
+  "order_id": "SS-20261109-ST002-0054",
+  "created_at": "2026-11-09 17:13:33",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00208",
+  "order_id": "SS-20261109-ST003-0015",
+  "created_at": "2026-11-09 21:44:37",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00209",
+  "order_id": "SS-20261109-ST001-0043",
+  "created_at": "2026-11-09 22:22:08",
+  "category": "Cold food",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 27.48
+  }
+ },
+ {
+  "complaint_id": "CMP-00210",
+  "order_id": "SS-20261110-ST001-0057",
+  "created_at": "2026-11-10 23:02:04",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00211",
+  "order_id": "SS-20261110-ST001-0056",
+  "created_at": "2026-11-10 23:43:44",
+  "category": "Wrong item",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00212",
+  "order_id": "SS-20261110-ST003-0043",
+  "created_at": "2026-11-11 01:48:10",
+  "category": "Wrong item",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00213",
+  "order_id": "SS-20261111-ST003-0035",
+  "created_at": "2026-11-11 13:51:36",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00214",
+  "order_id": "SS-20261111-ST001-0094",
+  "created_at": "2026-11-11 16:11:41",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00215",
+  "order_id": "SS-20261111-ST003-0024",
+  "created_at": "2026-11-11 21:10:48",
+  "category": "Wrong item",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00216",
+  "order_id": "SS-20261111-ST001-0061",
+  "created_at": "2026-11-11 22:44:45",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00217",
+  "order_id": "SS-20261112-ST001-0043",
+  "created_at": "2026-11-12 15:31:12",
+  "category": "Cold food",
+  "status": "Open",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00218",
+  "order_id": "SS-20261112-ST002-0061",
+  "created_at": "2026-11-12 18:25:33",
+  "category": "Missing item",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 8.49
+  }
+ },
+ {
+  "complaint_id": "CMP-00219",
+  "order_id": "SS-20261113-ST002-0036",
+  "created_at": "2026-11-13 20:49:09",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00220",
+  "order_id": "SS-20261113-ST001-0055",
+  "created_at": "2026-11-13 21:15:08",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 28.98
+  }
+ },
+ {
+  "complaint_id": "CMP-00221",
+  "order_id": "SS-20261113-ST002-0094",
+  "created_at": "2026-11-13 23:43:32",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00222",
+  "order_id": "SS-20261114-ST001-0079",
+  "created_at": "2026-11-14 18:27:29",
+  "category": "Wrong item",
+  "status": "Open",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00223",
+  "order_id": "SS-20261114-ST001-0066",
+  "created_at": "2026-11-14 18:56:19",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00224",
+  "order_id": "SS-20261114-ST001-0110",
+  "created_at": "2026-11-14 20:25:11",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00225",
+  "order_id": "SS-20261114-ST003-0071",
+  "created_at": "2026-11-14 22:08:10",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 3
+  }
+ },
+ {
+  "complaint_id": "CMP-00226",
+  "order_id": "SS-20261114-ST003-0032",
+  "created_at": "2026-11-14 23:18:03",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00227",
+  "order_id": "SS-20261116-ST002-0001",
+  "created_at": "2026-11-16 20:31:27",
+  "category": "Late delivery",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00228",
+  "order_id": "SS-20261116-ST003-0035",
+  "created_at": "2026-11-16 21:20:20",
+  "category": "Cold food",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00229",
+  "order_id": "SS-20261116-ST001-0002",
+  "created_at": "2026-11-16 23:41:49",
+  "category": "Wrong item",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 24.52
+  }
+ },
+ {
+  "complaint_id": "CMP-00230",
+  "order_id": "SS-20261118-ST001-0064",
+  "created_at": "2026-11-18 21:08:56",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00231",
+  "order_id": "SS-20261118-ST001-0089",
+  "created_at": "2026-11-18 23:19:24",
+  "category": "Wrong item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00232",
+  "order_id": "SS-20261119-ST001-0083",
+  "created_at": "2026-11-19 15:40:32",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 7.5
+  }
+ },
+ {
+  "complaint_id": "CMP-00233",
+  "order_id": "SS-20261119-ST002-0053",
+  "created_at": "2026-11-19 16:18:13",
+  "category": "Missing item",
+  "status": "Open",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00234",
+  "order_id": "SS-20261119-ST001-0077",
+  "created_at": "2026-11-19 16:36:29",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 8
+  }
+ },
+ {
+  "complaint_id": "CMP-00235",
+  "order_id": "SS-20261119-ST001-0030",
+  "created_at": "2026-11-19 21:08:08",
+  "category": "Wrong item",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00236",
+  "order_id": "SS-20261119-ST002-0055",
+  "created_at": "2026-11-19 21:19:18",
+  "category": "Cold food",
+  "status": "Closed",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ },
+ {
+  "complaint_id": "CMP-00237",
+  "order_id": "SS-20261120-ST001-0120",
+  "created_at": "2026-11-20 18:37:56",
+  "category": "Wrong item",
+  "status": "Open",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 5
+  }
+ },
+ {
+  "complaint_id": "CMP-00238",
+  "order_id": "SS-20261120-ST001-0027",
+  "created_at": "2026-11-20 19:46:47",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00239",
+  "order_id": "SS-20261120-ST001-0112",
+  "created_at": "2026-11-20 20:01:41",
+  "category": "Missing item",
+  "status": "Closed",
+  "resolution": {
+   "type": "Voucher",
+   "amount_gbp": 10
+  }
+ },
+ {
+  "complaint_id": "CMP-00240",
+  "order_id": "SS-20261120-ST002-0012",
+  "created_at": "2026-11-20 20:52:47",
+  "category": "Late delivery",
+  "status": "Closed",
+  "resolution": {
+   "type": "Refund",
+   "amount_gbp": 12.99
+  }
+ },
+ {
+  "complaint_id": "CMP-00241",
+  "order_id": "SS-20261120-ST001-0154",
+  "created_at": "2026-11-20 20:56:57",
+  "category": "Missing item",
+  "status": "Open",
+  "resolution": {
+   "type": "No action",
+   "amount_gbp": 0.0
+  }
+ }
+]

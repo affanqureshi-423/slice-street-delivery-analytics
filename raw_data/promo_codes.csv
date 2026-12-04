@@ -1,0 +1,5 @@
+promo_code,description,discount_type,value,valid_from,valid_to
+STUDENT15,15% off for students,PERCENT,15,2026-01-01,2026-12-31
+FAMILY5,5 GBP off orders over 25 GBP,FIXED,5,2026-01-01,2026-12-31
+MIDWEEK25,25% off on Tuesday and Wednesday,PERCENT,25,2026-01-01,2026-12-31
+WELCOME10,10% off your first order,PERCENT,10,2026-01-01,2026-12-31

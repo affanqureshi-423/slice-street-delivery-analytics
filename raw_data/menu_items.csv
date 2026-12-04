@@ -1,0 +1,29 @@
+item_id,item_name,category,size,price_gbp,is_vegetarian,contains_gluten,contains_dairy
+I001,Margherita Medium,Pizza,Medium,9.99,Y,Y,Y
+I002,Margherita Large,Pizza,Large,13.99,Y,Y,Y
+I003,Pepperoni Feast Medium,Pizza,Medium,11.99,N,Y,Y
+I004,Pepperoni Feast Large,Pizza,Large,15.99,N,Y,Y
+I005,BBQ Chicken Medium,Pizza,Medium,11.99,N,Y,Y
+I006,BBQ Chicken Large,Pizza,Large,15.99,N,Y,Y
+I007,Veggie Garden Medium,Pizza,Medium,10.99,Y,Y,Y
+I008,Veggie Garden Large,Pizza,Large,14.99,Y,Y,Y
+I009,Meat Overload Medium,Pizza,Medium,12.99,N,Y,Y
+I010,Meat Overload Large,Pizza,Large,16.99,N,Y,Y
+I011,Hot and Spicy Medium,Pizza,Medium,11.99,N,Y,Y
+I012,Hot and Spicy Large,Pizza,Large,15.99,N,Y,Y
+I013,Hawaiian Medium,Pizza,Medium,10.99,N,Y,Y
+I014,Hawaiian Large,Pizza,Large,14.99,N,Y,Y
+I015,Vegan Supreme Medium,Pizza,Medium,11.99,Y,Y,N
+I016,Vegan Supreme Large,Pizza,Large,15.99,Y,Y,N
+I017,Garlic Bread,Sides,Standard,3.99,Y,Y,Y
+I018,Cheesy Garlic Bread,Sides,Standard,4.99,Y,Y,Y
+I019,Chicken Wings 6pc,Sides,Standard,5.99,N,N,N
+I020,Potato Wedges,Sides,Standard,3.99,Y,N,N
+I021,Coleslaw,Sides,Standard,1.99,Y,N,Y
+I022,Chocolate Fudge Cake,Desserts,Standard,4.49,Y,Y,Y
+I023,Cookie Dough,Desserts,Standard,3.99,Y,Y,Y
+I024,Cola 1.5L,Drinks,Standard,3.29,Y,N,N
+I025,Lemonade 1.5L,Drinks,Standard,3.29,Y,N,N
+I026,Still Water 500ml,Drinks,Standard,1.29,Y,N,N
+I027,Garlic and Herb Dip,Dips,Standard,0.79,Y,N,Y
+I028,BBQ Dip,Dips,Standard,0.79,Y,N,N
