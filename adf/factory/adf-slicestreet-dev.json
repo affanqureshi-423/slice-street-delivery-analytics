@@ -1,0 +1,16 @@
+{
+	"name": "adf-slicestreet-dev",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "8edb97e6-62b6-4658-a5d8-bc631787015c",
+		"tenantId": "4ad01e4e-814a-47bf-aaad-050115b3c962"
+	}
+}
